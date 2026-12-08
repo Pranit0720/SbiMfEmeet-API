@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBIMF.eMeeting.API", "SBIMF.eMeeting.API\SBIMF.eMeeting.API.csproj", "{3A020F03-3584-4649-9C09-6E51C4B70CEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBIMF.eMeeting.DTO", "SBIMF.eMeeting.DTO\SBIMF.eMeeting.DTO.csproj", "{C7A87831-C058-45E5-BB26-A0A9C298E162}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBIMF.eMeeting.Interface", "SBIMF.eMeeting.Interface\SBIMF.eMeeting.Interface.csproj", "{F20E35AF-A5D3-4791-B826-E78A4D1CFEA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBIMF.eMeeting.Data.Persistence", "SBIMF.eMeeting.Data.Persistence\SBIMF.eMeeting.Data.Persistence.csproj", "{9D8F88BC-FD31-4D27-9E0E-48EB114E3C51}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBIMF.eMeeting.Business.Components", "SBIMF.eMeeting.Business.Components\SBIMF.eMeeting.Business.Components.csproj", "{B3C802D9-9215-42B2-A027-1D6B586C83B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBIMF.eMeeting.Infra", "SBIMF.eMeeting.Infra\SBIMF.eMeeting.Infra.csproj", "{7DF16AB2-8CE6-4021-A979-957CA9C47EBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A020F03-3584-4649-9C09-6E51C4B70CEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A020F03-3584-4649-9C09-6E51C4B70CEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A020F03-3584-4649-9C09-6E51C4B70CEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A020F03-3584-4649-9C09-6E51C4B70CEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7A87831-C058-45E5-BB26-A0A9C298E162}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7A87831-C058-45E5-BB26-A0A9C298E162}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7A87831-C058-45E5-BB26-A0A9C298E162}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7A87831-C058-45E5-BB26-A0A9C298E162}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F20E35AF-A5D3-4791-B826-E78A4D1CFEA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F20E35AF-A5D3-4791-B826-E78A4D1CFEA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F20E35AF-A5D3-4791-B826-E78A4D1CFEA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F20E35AF-A5D3-4791-B826-E78A4D1CFEA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D8F88BC-FD31-4D27-9E0E-48EB114E3C51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D8F88BC-FD31-4D27-9E0E-48EB114E3C51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D8F88BC-FD31-4D27-9E0E-48EB114E3C51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D8F88BC-FD31-4D27-9E0E-48EB114E3C51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3C802D9-9215-42B2-A027-1D6B586C83B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3C802D9-9215-42B2-A027-1D6B586C83B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3C802D9-9215-42B2-A027-1D6B586C83B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3C802D9-9215-42B2-A027-1D6B586C83B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DF16AB2-8CE6-4021-A979-957CA9C47EBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DF16AB2-8CE6-4021-A979-957CA9C47EBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DF16AB2-8CE6-4021-A979-957CA9C47EBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DF16AB2-8CE6-4021-A979-957CA9C47EBA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6C0B2264-E1BB-4DED-A1DB-236CC674C997}
+	EndGlobalSection
+EndGlobal
